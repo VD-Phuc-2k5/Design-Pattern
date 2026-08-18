@@ -1,0 +1,30 @@
+{
+    "name": "Design-Pattern",
+    "version": "1.0.0",
+    "main": "src/index.js",
+    "repository": "https://github.com/VD-Phuc-2k5/Design-Pattern.git",
+    "author": "VD-Phuc-2k5 <duyvo1954@gmail.com>",
+    "license": "MIT",
+    "scripts": {
+        "dev": "nodemon src/index.ts",
+        "eslint": "npx eslint .",
+        "eslint:fix": "npx eslint . --fix",
+        "prettier": "npx prettier --write ."
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@typescript-eslint/eslint-plugin": "^8.67.0",
+        "@typescript-eslint/parser": "^8.67.0",
+        "eslint": "^10.8.1",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-prettier": "^5.5.6",
+        "globals": "^17.11.0",
+        "jiti": "^2.7.0",
+        "nodemon": "^3.1.14",
+        "prettier": "^3.9.6",
+        "ts-node": "^10.9.2",
+        "tsconfig-paths": "^4.2.0",
+        "typescript": "^5.9.2",
+        "typescript-eslint": "^8.67.0"
+    }
+}
