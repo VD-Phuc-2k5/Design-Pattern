@@ -9,3 +9,11 @@
 - I stands for "Interface Segregation Principle": Clients should not be forced to depend on interfaces do not use.
 
 - D stands for "Dependency Inversion Principle": High-level modules should not depend on low-level modules. Both should depend on abstractions.
+
+## CREATIONAL DESIGN PATTERN
+
+### SINGLETON
+
+- The singleton design pattern is a way to make sure that a class has only one object ever created from it, and that object can be accessed from anywhere in your code.
+
+- This pattern is often used for things like database connections, logging or configuration settings, where having more than one instance could cause problems or waste resources.
