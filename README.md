@@ -21,3 +21,7 @@
 ### FACTORY
 
 - The factory method design pattern is creational pattern that defines an interface for creating an object, but allows subclasses to alter the type of objects that will be created.
+
+### BUILDER DESIGN
+
+- The builder design pattern lets you construct an object step by step, often using a chain of methods. It's especially useful when the object has a lot of optional parts or complex setup.
