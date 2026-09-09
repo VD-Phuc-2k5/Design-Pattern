@@ -17,3 +17,7 @@
 - The singleton design pattern is a way to make sure that a class has only one object ever created from it, and that object can be accessed from anywhere in your code.
 
 - This pattern is often used for things like database connections, logging or configuration settings, where having more than one instance could cause problems or waste resources.
+
+### FACTORY
+
+- The factory method design pattern is creational pattern that defines an interface for creating an object, but allows subclasses to alter the type of objects that will be created.
