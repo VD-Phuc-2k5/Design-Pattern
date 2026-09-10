@@ -29,3 +29,9 @@
 ### PROTOTYPE
 
 - The prototype pattern is a creational design pattern that lets you clone existing objects, rather than creating new ones from scratch.
+
+## STRUCTURAL DESIGN PATTERN
+
+### ADAPTER
+
+- it lets you plug one thing into another that wouldn't normally fit - without modifying their actual code.
