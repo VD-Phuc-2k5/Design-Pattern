@@ -57,3 +57,9 @@
 ### Flyweight
 
 - The Flyweight pattern is used when you have lots of similar object, and you want to save memory by reusing the parts that are common to all all of them.
+
+### Proxy
+
+- A proxy is like a smart middleman. It controls access to another object, which might be expensive to create, sensitive, or remote.
+
+- Instead of talking to the actual object direcly, you talk to the proxy - and the proxy decides when and how to reach the real thing.
