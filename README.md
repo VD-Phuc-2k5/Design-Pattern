@@ -34,4 +34,8 @@
 
 ### ADAPTER
 
-- it lets you plug one thing into another that wouldn't normally fit - without modifying their actual code.
+- It lets you plug one thing into another that wouldn't normally fit - without modifying their actual code.
+
+### BRIDGE
+
+- The bridge design pattern speparates an abstraction (the high-level logic) from its implementation (the low-level logic). It's like creating a bridge between two hierachies: one for abstractions, and another for implementations, so changes in one don't affect the other.
