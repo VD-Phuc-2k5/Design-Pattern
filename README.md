@@ -53,3 +53,7 @@
 - The facade design pattern is all about providing a simplified interface to a complex subsystem. It's like giving users clean, easy-to-use remote control for a machine that has tons of internal wiring and components - they don't need to know how it all works, just which buttons to press.
 
 - Usecase: when you want to simplify interactions with a complex system or group of classes.
+
+### Flyweight
+
+- The Flyweight pattern is used when you have lots of similar object, and you want to save memory by reusing the parts that are common to all all of them.
