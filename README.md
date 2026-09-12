@@ -43,3 +43,7 @@
 ### COMPOSITE
 
 - The composite pattern let lets you treat individual objects and compositions of objects uniformly. You can model tree-like structures where leaf nodes and composite nodes share the same interface.
+
+### Decorator
+
+- The decorator design pattern is a structural pattern that lets you dynamically add behavior or responsibilites to objects without modifying their original code. It's like wrapping a gift box with layers of decorative paper - each layer adds something new, but the box inside remains unchanged.
