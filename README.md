@@ -47,3 +47,9 @@
 ### Decorator
 
 - The decorator design pattern is a structural pattern that lets you dynamically add behavior or responsibilites to objects without modifying their original code. It's like wrapping a gift box with layers of decorative paper - each layer adds something new, but the box inside remains unchanged.
+
+### Facade
+
+- The facade design pattern is all about providing a simplified interface to a complex subsystem. It's like giving users clean, easy-to-use remote control for a machine that has tons of internal wiring and components - they don't need to know how it all works, just which buttons to press.
+
+- Usecase: when you want to simplify interactions with a complex system or group of classes.
