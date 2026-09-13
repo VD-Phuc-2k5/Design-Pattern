@@ -74,3 +74,7 @@
 ### Command
 
 - It decouples the sender of a request from the receiver by encapsulating the request as an object.
+
+### Iterator
+
+- The Iterator design pattern is all about providing a way to access the elements of a collection sequentially without exposing its underlying representation.
