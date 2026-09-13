@@ -94,3 +94,7 @@
 ### Strategy
 
 - The strategy pattern defines a family of algorithms (or behaviors), encapsulates each one, and makes them interchangeable. It lets the algorithm vary independently from the clients that use it.
+
+### Template Method
+
+- The template method pattern is a behavior design pattern that defines the skeleton of an algorithm in a base class method, deferring some steps to subclasses. It allows subclasses to redefine specific steps of the algorithm without changing its overall structure.
