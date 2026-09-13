@@ -90,3 +90,7 @@
 ### State
 
 - The state pattern allows an object to change its behavior when its internal state changes - as if the object changed its class. Instead of using conditionals, you delegate behavior to state-specific classes.
+
+### Strategy
+
+- The strategy pattern defines a family of algorithms (or behaviors), encapsulates each one, and makes them interchangeable. It lets the algorithm vary independently from the clients that use it.
