@@ -82,3 +82,7 @@
 ### Observer
 
 - The observer pattern defines a one-to-many relationship between objects. When one object (the subject) changes state, all its dependents (the observers) are notified and updated automatically.
+
+### Mediator
+
+- The mediator pattern centralizes communication between objects, so they don't talk to each other directly. Instead, they interact through a mediator, which coordinates and routes messages.
