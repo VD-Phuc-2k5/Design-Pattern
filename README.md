@@ -63,3 +63,10 @@
 - A proxy is like a smart middleman. It controls access to another object, which might be expensive to create, sensitive, or remote.
 
 - Instead of talking to the actual object direcly, you talk to the proxy - and the proxy decides when and how to reach the real thing.
+
+## BEHAVIORAL DESIGN PATTERN
+
+### Chain of responsibility
+
+- The chain of responsibility pattern lets you pass a request along series of handlers, where each one decides either to process
+  the request or pass it to the next in line.
