@@ -86,3 +86,7 @@
 ### Mediator
 
 - The mediator pattern centralizes communication between objects, so they don't talk to each other directly. Instead, they interact through a mediator, which coordinates and routes messages.
+
+### State
+
+- The state pattern allows an object to change its behavior when its internal state changes - as if the object changed its class. Instead of using conditionals, you delegate behavior to state-specific classes.
