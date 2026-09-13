@@ -78,3 +78,7 @@
 ### Iterator
 
 - The Iterator design pattern is all about providing a way to access the elements of a collection sequentially without exposing its underlying representation.
+
+### Observer
+
+- The observer pattern defines a one-to-many relationship between objects. When one object (the subject) changes state, all its dependents (the observers) are notified and updated automatically.
