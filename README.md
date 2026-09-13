@@ -70,3 +70,7 @@
 
 - The chain of responsibility pattern lets you pass a request along series of handlers, where each one decides either to process
   the request or pass it to the next in line.
+
+### Command
+
+- It decouples the sender of a request from the receiver by encapsulating the request as an object.
